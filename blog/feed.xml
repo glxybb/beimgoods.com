@@ -8,8 +8,17 @@
     <atom:link href="https://beimgoods.com/blog/feed.xml" rel="self" type="application/rss+xml" />
 
 
+  <item>
+     <title>I am starting a Whatnot live show. I am a new seller. I need some tips and tricks.</title>
+      <link>https://beimgoods.com/blog/whatnot-new-seller-chat-reader-automatic/</link>
+      <guid isPermaLink="true">https://beimgoods.com/blog/whatnot-new-seller-chat-reader-automatic/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>New Whatnot seller tips and tricks. Adding Whatnot chats to an automatic live chat reader is like having a helper</description>
+     <category>Whatnot</category>
+  </item>
 
-      <item>
+    
+  <item>
      <title>I want to add Zoom meeting chats to a chat reader or a text-to-speech. How do I do that?</title>
       <link>https://beimgoods.com/blog/zoom-chat-reader-automatic/</link>
       <guid isPermaLink="true">https://beimgoods.com/blog/zoom-chat-reader-automatic/</guid>
