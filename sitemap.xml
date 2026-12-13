@@ -66,13 +66,19 @@
   
 <url>
     <loc>https://beimgoods.com/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
-
-    <url>
+  <url>
+    <loc>https://beimgoods.com/blog/whatnot-new-seller-chat-reader-automatic/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://beimgoods.com/blog/zoom-chat-reader-automatic/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
